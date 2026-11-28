@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gini-inequality"
+version = "1.0.0"
+description = "Gini coefficient, top income shares and poverty headcount."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "S M Nazmuz Sakib", email = "sakibpedia@gmail.com"}]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Economics",
+]
+
+[project.scripts]
+gini-inequality = "gini_inequality.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["gini_inequality"]
